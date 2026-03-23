@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>लगइन - HR प्रणाली</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="auth-card">
+            <div class="logo">
+                <h1>HR<span>Pro</span></h1>
+            </div>
+            
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="email">इमेल ठेगाना</label>
+                    <input type="email" id="email" name="email" placeholder="आफ्नो इमेल प्रविष्ट गर्नुहोस्" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">पासवर्ड</label>
+                    <input type="password" id="password" name="password" placeholder="आफ्नो पासवर्ड प्रविष्ट गर्नुहोस्" required>
+                </div>
+                
+                <div class="remember-forgot">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">मलाई सम्झनुहोस्</label>
+                    </div>
+                    <a href="forget_password.html" class="forgot-password">पासवर्ड बिर्सनुभयो?</a>
+                </div>
+                
+                <button type="submit" class="btn">साइन इन</button>
+            </form>
+            
+            <div class="divider">
+                <span>वा</span>
+            </div>
+            
+            <p class="switch-link">
+                खाता छैन? <a href="signup.php">खाता बनाउनुहोस्</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
